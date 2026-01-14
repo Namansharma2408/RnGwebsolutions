@@ -4,19 +4,11 @@ const Team = [
 	{
 		id: 1,
 		name: 'Raymond Shaw',
-		role: 'Marketing Head',
+		role: 'CEO',
 		image: 'v1758185870/kcdnt7ynbwqkgqd2wlf3.jpg',
 		description:
 			'Raymond Shaw is a strategic marketing professional with expertise in brand development and digital marketing campaigns. As Marketing Head, he crafts compelling brand narratives and implements data-driven marketing strategies that boost online visibility and drive customer acquisition for businesses.',
-	},
-	{
-		id: 2,
-		name: 'Naman Sharma',
-		role: 'Technical Head',
-		image: 'v1757449476/qwi3sqtmygll4mezx8va.png',
-		description:
-			'Naman Sharma is an accomplished technical leader with deep expertise in web development, system architecture, and emerging technologies. As Technical Head, he oversees all technical operations, ensures robust solutions, and leads the implementation of cutting-edge technologies for optimal performance.',
-	},
+	}
 ];
 
 const TeamSection = () => {
